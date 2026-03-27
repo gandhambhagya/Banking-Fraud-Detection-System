@@ -195,7 +195,7 @@ POST /ml/predict
 ### 🔹 Clone Repository
 
 ```bash
-git clone https://github.com/KhushiRokade/Banking-Fraud-Detection-System.git
+git clone https://github.com/gandhambhagya/Banking-Fraud-Detection-System.git
 cd Banking-Fraud-Detection-System
 ```
 
@@ -250,6 +250,6 @@ npm start
 
 ## 👨‍💻 Author
 
-**Khushi Rokade**
+**GANDHAM BHAGYA SRI LAKSHMI**
 B.Tech Final Year
 Full-Stack & ML Enthusiast

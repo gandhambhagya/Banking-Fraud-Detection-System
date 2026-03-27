@@ -24,12 +24,12 @@ Long countTotalFrauds();
 Double averageRiskScore();
 
 @Query("""
-SELECT DATE(f.timestamp), COUNT(f)
+SELECT CAST(f.timestamp AS DATE), COUNT(f)
 FROM FraudRisk f
 WHERE f.fraud = true
 AND f.timestamp IS NOT NULL
-GROUP BY DATE(f.timestamp)
-ORDER BY DATE(f.timestamp)
+GROUP BY CAST(f.timestamp AS DATE)
+ORDER BY CAST(f.timestamp AS DATE)
 """)
 List<Object[]> fraudTrend();
 
